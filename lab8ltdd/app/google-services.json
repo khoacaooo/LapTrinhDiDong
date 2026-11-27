@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1035926079029",
+    "project_id": "piza-85198",
+    "storage_bucket": "piza-85198.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1035926079029:android:044b2a09a94fcc8665137c",
+        "android_client_info": {
+          "package_name": "com.example.lab8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA3KOfYV_mxzba9kYX2pmXzg--M1tAjJT8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
